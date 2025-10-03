@@ -1,0 +1,35 @@
+{
+    "services_requiring_approval": {
+        "SRV1001": true,
+        "SRV1002": true,
+        "SRV1003": false,
+        "SRV2001": false,
+        "SRV2002": false,
+        "SRV2003": false,
+        "SRV2004": false,
+        "SRV2006": false,
+        "SRV2007": false,
+        "SRV2008": true,
+        "SRV2010": false,
+        "SRV2011": false
+    },
+    "diagnosis_requiring_approval": {
+        "E11.9": true,
+        "E66.3": false,
+        "E66.9": false,
+        "E88.9": false,
+        "G43.9": false,
+        "J45.909": false,
+        "N39.0": false,
+        "R07.9": true,
+        "R51": false,
+        "R73.03": false,
+        "Z34.0": true
+    },
+    "amount_threshold": 250,
+    "id_format_rules": {
+        "case_requirement": "uppercase",
+        "character_set": "alphanumeric",
+        "unique_id_pattern": "^[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$"
+    }
+}
